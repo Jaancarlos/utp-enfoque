@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="56" height="32" viewBox="0 0 56 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="UTP AF / Interruptor de accesibilidad">
+<path d="M16 1H40C48.2843 1 55 7.71573 55 16C55 24.2843 48.2843 31 40 31H16C7.71573 31 1 24.2843 1 16C1 7.84502 7.50774 1.21001 15.6133 1.00488L16 1Z" fill="white"/>
+<path d="M16 1H40C48.2843 1 55 7.71573 55 16C55 24.2843 48.2843 31 40 31H16C7.71573 31 1 24.2843 1 16C1 7.84502 7.50774 1.21001 15.6133 1.00488L16 1Z" stroke="#475569" stroke-width="2"/>
+<circle id="Indicador" cx="16" cy="16" r="11" fill="#475569"/>
+</g>
+</svg>
