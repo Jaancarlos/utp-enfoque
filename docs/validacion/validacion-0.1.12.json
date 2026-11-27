@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-22",
+  "version": "0.1.12+13",
+  "status": "built",
+  "change": "Android launcher icon from existing UTP Enfoque graduation cap vector",
+  "icon": {
+    "legacy_pngs_verified": 10,
+    "adaptive_api_levels": [
+      26,
+      33
+    ],
+    "monochrome_layer": true,
+    "source": "assets/branding/app_icon.svg",
+    "preview": "evidence/app-icon-0.1.12.png",
+    "visual_review_passed": true,
+    "packaged_resources_verified": true
+  },
+  "apk": {
+    "path": "build/app/outputs/flutter-apk/utp-enfoque-0.1.12.apk",
+    "bytes": 156750018,
+    "sha256": "5814207EAF93271F2DCECD70F2936F3ED1C66434F057E0C23284C26E81DEC84F",
+    "signature_v2_verified": true,
+    "same_certificate_as_0_1_11": true,
+    "physical_device_update_tested": false
+  },
+  "validation": {
+    "dart_code_changed": false,
+    "previous_flutter_test_version": "0.1.11+12",
+    "previous_flutter_tests_passed": 102,
+    "flutter_suite_rerun_for_resource_only_change": false
+  },
+  "backend": {
+    "user_reported_activation": true,
+    "anonymous_rpc_probe": "401/42501: permission denied for function get_account_state",
+    "anonymous_schema_probe_limit_0": "401/42501: permission denied for table account_lifecycle",
+    "objects_exist": true,
+    "production_modified_by_agent": false,
+    "authenticated_lifecycle_flow_tested": false,
+    "cron_execution_verified": false
+  }
+}

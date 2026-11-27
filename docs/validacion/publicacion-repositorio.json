@@ -1,0 +1,12 @@
+{
+  "fecha": "2026-11-26",
+  "version": "0.1.12+13",
+  "source_commit": "691cde4",
+  "entorno": "Copia limpia del primer commit; Flutter 3.41.9 y Dart 3.11.5 en Windows",
+  "dependencias": "flutter pub get --offline completado; solo se corrigió la clasificación de http como dependencia directa de producción, sin cambiar su versión",
+  "analisis": "flutter analyze --no-pub: sin incidencias",
+  "pruebas": "flutter test --no-pub: 102 aprobadas",
+  "backend_real_modificado": false,
+  "sesiones_usabilidad_realizadas": false,
+  "prueba_fisica_android_en_esta_validacion": false
+}
