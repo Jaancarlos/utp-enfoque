@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-22",
+  "version": "0.1.11+12",
+  "status": "compatible_with_current_backend",
+  "flutter_analyze": "no_issues",
+  "flutter_tests_passed": 102,
+  "apk": {
+    "path": "build/app/outputs/flutter-apk/utp-enfoque-0.1.11.apk",
+    "bytes": 156679524,
+    "sha256": "8578679E7AC6514744ECE4FD770559A807B9D0C05AC52313D3A9BFCE9F229E20",
+    "signature_v2_verified": true,
+    "same_signing_certificate_as_0_1_10": true,
+    "physical_device_update_tested": false
+  },
+  "backend": {
+    "production_modified": false,
+    "read_only_probe": {
+      "get_account_state": "404/PGRST202",
+      "account_lifecycle_limit_0": "404/PGRST205"
+    },
+    "compatibility_requires_both_missing": true,
+    "auth_and_rls_preserved": true,
+    "known_inactive_accounts_cannot_fall_back": true,
+    "deletion_and_deactivation_enabled": false,
+    "migration_approval_pending": true
+  }
+}
